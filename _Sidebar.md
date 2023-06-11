@@ -21,6 +21,7 @@
 ## Type Object 
 - [Color]()
 - [Scene]()
+- [GameObject]()
 
 
 
